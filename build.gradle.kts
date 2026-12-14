@@ -44,7 +44,7 @@ val grpcVersion = "1.86.0"
 val nettyNativeVersion = "4.1.132.Final"
 
 dependencies {
-    implementation("com.google.protobuf:protobuf-java:4.36.2")
+    implementation("com.google.protobuf:protobuf-java:4.37.0")
     implementation("io.grpc:grpc-stub:$grpcVersion")
     implementation("io.grpc:grpc-netty:$grpcVersion")
     implementation("io.grpc:grpc-protobuf:$grpcVersion")
